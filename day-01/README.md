@@ -1,10 +1,10 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
+What I built: Created a Linux permissions script (permissions.sh) to create files and manage their access permissions using chmod.
 
-What it printed: ...
+What it printed: Displayed file permissions (600 and 644), permission values in numeric format, and the logged-in username.
 
-What I learned: ...
+What I learned: Learned about Linux file permissions, chmod commands, and how to control file access. Also, tried chmod 777 on a test file and understood why giving everyone full permissions is dangerous.
 
 ![output](output_day1.png)
 
