@@ -1,10 +1,10 @@
 # Day 2: Networks: IP, ports, services
 
-What I built: ...
+What I built: Created a Python port scanning script using sockets to check common network ports on my own machine (127.0.0.1).
 
-What it printed: ...
+What it printed: Displayed the number of ports checked and identified open ports, including port 8000 running a local web server.
 
-What I learned: ...
+What I learned: Learned about port scanning, TCP connections, open ports, and how attackers may identify services running on a system. Understood the importance of scanning only authorized machines and explored Nmap for network scanning.
 
 ![output](output_day2.png)
 
