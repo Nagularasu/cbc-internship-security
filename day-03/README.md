@@ -1,10 +1,10 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+What I built: Created a Python script to inspect HTTP response headers of the practice web application and identify missing security protections.
 
-What it printed: ...
+What it printed: Displayed the HTTP response status, available response headers, and a list of missing security headers.
 
-What I learned: ...
+What I learned: Learned about HTTP security headers such as Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Strict-Transport-Security, and Referrer-Policy, and how they help protect web applications from common security threats.
 
 ![output](output_day3.png)
 
