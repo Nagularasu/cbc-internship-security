@@ -1,10 +1,10 @@
 # Day 4: Passwords and hashing
 
-What I built: ...
+What I built: Created a Python password hashing system using PBKDF2-HMAC with SHA-256 and random salts to securely store and verify passwords.
 
-What it printed: ...
+What it printed: Displayed the stored password length, confirmed that the same password produces different stored values, and showed successful verification of the correct password and rejection of the wrong password.
 
-What I learned: ...
+What I learned: Learned about password hashing, random salts, PBKDF2, and secure password verification. The same password produces different stored values because a new random salt is generated each time. Also understood why plain SHA-256 hashing should not be used alone for password storage.
 
 ![output](output_day4.png)
 
