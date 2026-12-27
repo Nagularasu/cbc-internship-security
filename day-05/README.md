@@ -4,7 +4,7 @@ What I built: Created a Python file integrity monitoring script using SHA-256 ha
 
 What it printed: Displayed the number of files saved in the baseline and identified modified, deleted, and newly created files.
 
-What I learned: Learned how SHA-256 hashing helps monitor file integrity and detect unauthorized changes. Also edited a file inside day-05/watch and ran the comparison again to observe how file modifications are detected.
+What I learned: Learned how SHA-256 hashing helps monitor file integrity and detect unauthorized changes. Also ran the comparison again to observe how file modifications are detected.
 
 ![output](output_day5.png)
 
